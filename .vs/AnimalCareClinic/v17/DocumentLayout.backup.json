@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Fifth Semester\\Web\\AnimalCareClinic\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D18884A3-0D2D-443B-828F-3F488485EE28}|AnimalCareClinic\\AnimalCareClinic.csproj|e:\\fifth semester\\web\\animalcareclinic\\animalcareclinic\\views\\animals\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D18884A3-0D2D-443B-828F-3F488485EE28}|AnimalCareClinic\\AnimalCareClinic.csproj|solutionrelative:animalcareclinic\\views\\animals\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D18884A3-0D2D-443B-828F-3F488485EE28}|AnimalCareClinic\\AnimalCareClinic.csproj|e:\\fifth semester\\web\\animalcareclinic\\animalcareclinic\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D18884A3-0D2D-443B-828F-3F488485EE28}|AnimalCareClinic\\AnimalCareClinic.csproj|solutionrelative:animalcareclinic\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D18884A3-0D2D-443B-828F-3F488485EE28}|AnimalCareClinic\\AnimalCareClinic.csproj|e:\\fifth semester\\web\\animalcareclinic\\animalcareclinic\\views\\animals\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D18884A3-0D2D-443B-828F-3F488485EE28}|AnimalCareClinic\\AnimalCareClinic.csproj|solutionrelative:animalcareclinic\\views\\animals\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "E:\\Fifth Semester\\Web\\AnimalCareClinic\\AnimalCareClinic\\Views\\Animals\\Delete.cshtml",
+              "RelativeDocumentMoniker": "AnimalCareClinic\\Views\\Animals\\Delete.cshtml",
+              "ToolTip": "E:\\Fifth Semester\\Web\\AnimalCareClinic\\AnimalCareClinic\\Views\\Animals\\Delete.cshtml",
+              "RelativeToolTip": "AnimalCareClinic\\Views\\Animals\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T19:31:50.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\Fifth Semester\\Web\\AnimalCareClinic\\AnimalCareClinic\\Views\\Animals\\Create.cshtml",
+              "RelativeDocumentMoniker": "AnimalCareClinic\\Views\\Animals\\Create.cshtml",
+              "ToolTip": "E:\\Fifth Semester\\Web\\AnimalCareClinic\\AnimalCareClinic\\Views\\Animals\\Create.cshtml",
+              "RelativeToolTip": "AnimalCareClinic\\Views\\Animals\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T19:31:04.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "E:\\Fifth Semester\\Web\\AnimalCareClinic\\AnimalCareClinic\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "AnimalCareClinic\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "E:\\Fifth Semester\\Web\\AnimalCareClinic\\AnimalCareClinic\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "AnimalCareClinic\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T19:28:53.853Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
